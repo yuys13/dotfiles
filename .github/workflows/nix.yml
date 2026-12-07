@@ -24,7 +24,7 @@ jobs:
       - name: Install Nix
         uses: cachix/install-nix-action@v32.1.0
       - name: Setup Cachix
-        uses: cachix/cachix-action@v18
+        uses: cachix/cachix-action@v18.0.0
         with:
           name: yuys13
           authToken: '${{ secrets.CACHIX_AUTH_TOKEN }}'
@@ -42,7 +42,7 @@ jobs:
       - name: Install Nix
         uses: cachix/install-nix-action@v32.1.0
       - name: Setup Cachix
-        uses: cachix/cachix-action@v18
+        uses: cachix/cachix-action@v18.0.0
         with:
           name: yuys13
           authToken: '${{ secrets.CACHIX_AUTH_TOKEN }}'

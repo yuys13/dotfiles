@@ -67,7 +67,8 @@ jobs:
           echo "build-aarch64-darwin: ${{ needs.build-aarch64-darwin.result }}"
           echo "build-x86_64-linux: ${{ needs.build-x86_64-linux.result }}"
       - name: Check job results
-        if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+        if: >-
+          needs.flake-check.result != 'success' || needs.build-aarch64-darwin.result != 'success' || needs.build-x86_64-linux.result != 'success'
         run: |
-          echo "One or more required jobs failed or were cancelled."
+          echo "One or more required jobs did not succeed."
           exit 1

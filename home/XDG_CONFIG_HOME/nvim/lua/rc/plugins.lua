@@ -113,7 +113,6 @@ return {
           override = function(conf, source_winid)
             conf.col = vim.fn.winwidth(source_winid)
             conf.row = 0
-            vim.pretty_print(conf)
             return conf
           end,
         },

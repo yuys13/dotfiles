@@ -105,14 +105,14 @@ return {
             local augroup = vim.api.nvim_create_augroup('LspAutoCmd', { clear = false })
             vim.api.nvim_create_autocmd({ 'CursorHold', 'CursorHoldI' }, {
               group = augroup,
-              buffer = event.buf,
+              buf = event.buf,
               callback = function()
                 vim.lsp.buf.document_highlight()
               end,
             })
             vim.api.nvim_create_autocmd({ 'CursorMoved', 'CursorMovedI' }, {
               group = augroup,
-              buffer = event.buf,
+              buf = event.buf,
               callback = function()
                 vim.lsp.buf.clear_references()
               end,
@@ -131,7 +131,7 @@ return {
         group = vim.api.nvim_create_augroup('UserLspConfigBufferClear', {}),
         callback = function(args)
           local augroup = vim.api.nvim_create_augroup('LspAutoCmd', { clear = false })
-          vim.api.nvim_clear_autocmds { group = augroup, buffer = args.buf }
+          vim.api.nvim_clear_autocmds { group = augroup, buf = args.buf }
         end,
       })
 

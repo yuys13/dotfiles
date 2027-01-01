@@ -15,7 +15,6 @@ cask "brave-browser"
 cask "deepl"
 # GNU Emacs text editor with patches
 cask "d12frosted/emacs-plus/emacs-plus-app", trusted: true
-cask "font-hackgen-nerd"
 # Web browser
 cask "google-chrome"
 # Client for the Google Drive storage service

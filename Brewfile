@@ -11,8 +11,6 @@ brew "zsh-syntax-highlighting"
 cask "antigravity"
 # Web browser focusing on privacy
 cask "brave-browser"
-# AI-powered translator
-cask "deepl"
 # GNU Emacs text editor with patches
 cask "d12frosted/emacs-plus/emacs-plus-app", trusted: true
 # Web browser
